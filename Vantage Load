@@ -1,6 +1,6 @@
 
 local response = request({
-    Url = "roblox.vantage-scripting.workers.dev/",
+    Url = "https://roblox.vantage-scripting.workers.dev/",
     Method = "GET",
     Headers = {
         ["Vantage"] = "1"
